@@ -28,6 +28,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shounak-06/DSA-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0142-linked-list-cycle-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0142-linked-list-cycle-ii) |
 ## String
 |  |
 | ------- |
@@ -51,9 +52,15 @@
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shounak-06/DSA-Practice/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0142-linked-list-cycle-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0142-linked-list-cycle-ii) |
 | [0328-odd-even-linked-list](https://github.com/shounak-06/DSA-Practice/tree/master/0328-odd-even-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shounak-06/DSA-Practice/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0142-linked-list-cycle-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0142-linked-list-cycle-ii) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
