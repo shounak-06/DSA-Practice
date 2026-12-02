@@ -17,6 +17,7 @@
 | [0073-set-matrix-zeroes](https://github.com/shounak-06/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/shounak-06/DSA-Practice/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/shounak-06/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/shounak-06/DSA-Practice/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shounak-06/DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0216-combination-sum-iii](https://github.com/shounak-06/DSA-Practice/tree/master/0216-combination-sum-iii) |
@@ -40,6 +41,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shounak-06/DSA-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0073-set-matrix-zeroes](https://github.com/shounak-06/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0128-longest-consecutive-sequence](https://github.com/shounak-06/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/shounak-06/DSA-Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0142-linked-list-cycle-ii) |
 ## String
@@ -116,4 +118,8 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/shounak-06/DSA-Practice/tree/master/0048-rotate-image) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/shounak-06/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
