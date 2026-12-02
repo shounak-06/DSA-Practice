@@ -24,6 +24,7 @@
 | [0136-single-number](https://github.com/shounak-06/DSA-Practice/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shounak-06/DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0216-combination-sum-iii](https://github.com/shounak-06/DSA-Practice/tree/master/0216-combination-sum-iii) |
+| [0485-max-consecutive-ones](https://github.com/shounak-06/DSA-Practice/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/shounak-06/DSA-Practice/tree/master/0704-binary-search) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shounak-06/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Backtracking
