@@ -25,6 +25,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shounak-06/DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0216-combination-sum-iii](https://github.com/shounak-06/DSA-Practice/tree/master/0216-combination-sum-iii) |
 | [0268-missing-number](https://github.com/shounak-06/DSA-Practice/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/shounak-06/DSA-Practice/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/shounak-06/DSA-Practice/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/shounak-06/DSA-Practice/tree/master/0704-binary-search) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shounak-06/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -91,6 +92,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shounak-06/DSA-Practice/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/shounak-06/DSA-Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0142-linked-list-cycle-ii) |
+| [0283-move-zeroes](https://github.com/shounak-06/DSA-Practice/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/shounak-06/DSA-Practice/tree/master/0876-middle-of-the-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shounak-06/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Floyd's Cycle Finding Algorithm
