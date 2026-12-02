@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0018-4sum](https://github.com/shounak-06/DSA-Practice/tree/master/0018-4sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/shounak-06/DSA-Practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shounak-06/DSA-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/shounak-06/DSA-Practice/tree/master/0035-search-insert-position) |
@@ -67,6 +68,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0018-4sum](https://github.com/shounak-06/DSA-Practice/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shounak-06/DSA-Practice/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/shounak-06/DSA-Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0142-linked-list-cycle-ii) |
@@ -89,4 +91,8 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shounak-06/DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0704-binary-search](https://github.com/shounak-06/DSA-Practice/tree/master/0704-binary-search) |
+## Sorting
+|  |
+| ------- |
+| [0018-4sum](https://github.com/shounak-06/DSA-Practice/tree/master/0018-4sum) |
 <!---LeetCode Topics End-->
