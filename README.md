@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/shounak-06/DSA-Practice/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/shounak-06/DSA-Practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/shounak-06/DSA-Practice/tree/master/0018-4sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/shounak-06/DSA-Practice/tree/master/0033-search-in-rotated-sorted-array) |
@@ -42,6 +43,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/shounak-06/DSA-Practice/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shounak-06/DSA-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0073-set-matrix-zeroes](https://github.com/shounak-06/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/shounak-06/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
