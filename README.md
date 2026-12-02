@@ -12,6 +12,7 @@
 | [0039-combination-sum](https://github.com/shounak-06/DSA-Practice/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/shounak-06/DSA-Practice/tree/master/0051-n-queens) |
+| [0054-spiral-matrix](https://github.com/shounak-06/DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/shounak-06/DSA-Practice/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/shounak-06/DSA-Practice/tree/master/0136-single-number) |
@@ -98,4 +99,12 @@
 | ------- |
 | [0015-3sum](https://github.com/shounak-06/DSA-Practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/shounak-06/DSA-Practice/tree/master/0018-4sum) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/shounak-06/DSA-Practice/tree/master/0054-spiral-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/shounak-06/DSA-Practice/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
