@@ -46,4 +46,5 @@
 | ------- |
 | [0078-subsets](https://github.com/shounak-06/DSA-Practice/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/shounak-06/DSA-Practice/tree/master/0136-single-number) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/shounak-06/DSA-Practice/tree/master/2220-minimum-bit-flips-to-convert-number) |
 <!---LeetCode Topics End-->
