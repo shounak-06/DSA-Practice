@@ -13,6 +13,7 @@
 | [0040-combination-sum-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0040-combination-sum-ii) |
 | [0048-rotate-image](https://github.com/shounak-06/DSA-Practice/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/shounak-06/DSA-Practice/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/shounak-06/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/shounak-06/DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/shounak-06/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/shounak-06/DSA-Practice/tree/master/0078-subsets) |
@@ -55,6 +56,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/shounak-06/DSA-Practice/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/shounak-06/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shounak-06/DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Bracket Sequences
 |  |
@@ -127,4 +129,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/shounak-06/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/shounak-06/DSA-Practice/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
