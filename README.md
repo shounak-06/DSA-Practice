@@ -24,6 +24,7 @@
 | [0136-single-number](https://github.com/shounak-06/DSA-Practice/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shounak-06/DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0216-combination-sum-iii](https://github.com/shounak-06/DSA-Practice/tree/master/0216-combination-sum-iii) |
+| [0268-missing-number](https://github.com/shounak-06/DSA-Practice/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/shounak-06/DSA-Practice/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/shounak-06/DSA-Practice/tree/master/0704-binary-search) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shounak-06/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -50,6 +51,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/shounak-06/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/shounak-06/DSA-Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0142-linked-list-cycle-ii) |
+| [0268-missing-number](https://github.com/shounak-06/DSA-Practice/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -70,6 +72,7 @@
 | ------- |
 | [0078-subsets](https://github.com/shounak-06/DSA-Practice/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/shounak-06/DSA-Practice/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/shounak-06/DSA-Practice/tree/master/0268-missing-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/shounak-06/DSA-Practice/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Linked List
 |  |
@@ -107,12 +110,14 @@
 | [0035-search-insert-position](https://github.com/shounak-06/DSA-Practice/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shounak-06/DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0268-missing-number](https://github.com/shounak-06/DSA-Practice/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/shounak-06/DSA-Practice/tree/master/0704-binary-search) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/shounak-06/DSA-Practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/shounak-06/DSA-Practice/tree/master/0018-4sum) |
+| [0268-missing-number](https://github.com/shounak-06/DSA-Practice/tree/master/0268-missing-number) |
 ## Matrix
 |  |
 | ------- |
@@ -128,6 +133,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/shounak-06/DSA-Practice/tree/master/0048-rotate-image) |
+| [0268-missing-number](https://github.com/shounak-06/DSA-Practice/tree/master/0268-missing-number) |
 ## Union-Find
 |  |
 | ------- |
