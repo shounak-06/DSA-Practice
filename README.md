@@ -7,6 +7,7 @@
 | [0039-combination-sum](https://github.com/shounak-06/DSA-Practice/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/shounak-06/DSA-Practice/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/shounak-06/DSA-Practice/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/shounak-06/DSA-Practice/tree/master/0216-combination-sum-iii) |
 ## Backtracking
 |  |
@@ -16,6 +17,7 @@
 | [0039-combination-sum](https://github.com/shounak-06/DSA-Practice/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/shounak-06/DSA-Practice/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/shounak-06/DSA-Practice/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/shounak-06/DSA-Practice/tree/master/0216-combination-sum-iii) |
 ## Algorithm X
 |  |
@@ -38,4 +40,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/shounak-06/DSA-Practice/tree/master/0022-generate-parentheses) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/shounak-06/DSA-Practice/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
