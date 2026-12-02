@@ -12,6 +12,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shounak-06/DSA-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/shounak-06/DSA-Practice/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/shounak-06/DSA-Practice/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/shounak-06/DSA-Practice/tree/master/0051-n-queens) |
@@ -28,4 +29,13 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shounak-06/DSA-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/shounak-06/DSA-Practice/tree/master/0022-generate-parentheses) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/shounak-06/DSA-Practice/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/shounak-06/DSA-Practice/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
