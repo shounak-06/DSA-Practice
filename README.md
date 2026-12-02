@@ -47,4 +47,12 @@
 | [0078-subsets](https://github.com/shounak-06/DSA-Practice/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/shounak-06/DSA-Practice/tree/master/0136-single-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/shounak-06/DSA-Practice/tree/master/2220-minimum-bit-flips-to-convert-number) |
+## Linked List
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/shounak-06/DSA-Practice/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/shounak-06/DSA-Practice/tree/master/0019-remove-nth-node-from-end-of-list) |
 <!---LeetCode Topics End-->
