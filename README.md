@@ -66,6 +66,7 @@
 | [0022-generate-parentheses](https://github.com/shounak-06/DSA-Practice/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/shounak-06/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shounak-06/DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0509-fibonacci-number](https://github.com/shounak-06/DSA-Practice/tree/master/0509-fibonacci-number) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -108,6 +109,7 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/shounak-06/DSA-Practice/tree/master/0206-reverse-linked-list) |
+| [0509-fibonacci-number](https://github.com/shounak-06/DSA-Practice/tree/master/0509-fibonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -141,6 +143,7 @@
 | [0048-rotate-image](https://github.com/shounak-06/DSA-Practice/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/shounak-06/DSA-Practice/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/shounak-06/DSA-Practice/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/shounak-06/DSA-Practice/tree/master/0509-fibonacci-number) |
 ## Union-Find
 |  |
 | ------- |
@@ -149,4 +152,8 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/shounak-06/DSA-Practice/tree/master/0053-maximum-subarray) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/shounak-06/DSA-Practice/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
