@@ -9,6 +9,7 @@
 | [0051-n-queens](https://github.com/shounak-06/DSA-Practice/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/shounak-06/DSA-Practice/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/shounak-06/DSA-Practice/tree/master/0136-single-number) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/shounak-06/DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0216-combination-sum-iii](https://github.com/shounak-06/DSA-Practice/tree/master/0216-combination-sum-iii) |
 ## Backtracking
 |  |
@@ -74,4 +75,8 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/shounak-06/DSA-Practice/tree/master/0206-reverse-linked-list) |
+## Binary Search
+|  |
+| ------- |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/shounak-06/DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 <!---LeetCode Topics End-->
