@@ -31,6 +31,7 @@
 | [0485-max-consecutive-ones](https://github.com/shounak-06/DSA-Practice/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/shounak-06/DSA-Practice/tree/master/0704-binary-search) |
+| [0735-asteroid-collision](https://github.com/shounak-06/DSA-Practice/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shounak-06/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Backtracking
 |  |
@@ -139,6 +140,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/shounak-06/DSA-Practice/tree/master/0054-spiral-matrix) |
+| [0735-asteroid-collision](https://github.com/shounak-06/DSA-Practice/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shounak-06/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
@@ -167,6 +169,7 @@
 | [0225-implement-stack-using-queues](https://github.com/shounak-06/DSA-Practice/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/shounak-06/DSA-Practice/tree/master/0232-implement-queue-using-stacks) |
 | [0503-next-greater-element-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/shounak-06/DSA-Practice/tree/master/0735-asteroid-collision) |
 ## Design
 |  |
 | ------- |
