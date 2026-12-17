@@ -32,6 +32,7 @@
 | [0503-next-greater-element-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/shounak-06/DSA-Practice/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/shounak-06/DSA-Practice/tree/master/0735-asteroid-collision) |
+| [1004-max-consecutive-ones-iii](https://github.com/shounak-06/DSA-Practice/tree/master/1004-max-consecutive-ones-iii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shounak-06/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Backtracking
 |  |
@@ -126,6 +127,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shounak-06/DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/shounak-06/DSA-Practice/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/shounak-06/DSA-Practice/tree/master/0704-binary-search) |
+| [1004-max-consecutive-ones-iii](https://github.com/shounak-06/DSA-Practice/tree/master/1004-max-consecutive-ones-iii) |
 ## Sorting
 |  |
 | ------- |
@@ -191,4 +193,9 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shounak-06/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1004-max-consecutive-ones-iii](https://github.com/shounak-06/DSA-Practice/tree/master/1004-max-consecutive-ones-iii) |
+## Prefix Sum
+|  |
+| ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/shounak-06/DSA-Practice/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
