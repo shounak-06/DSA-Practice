@@ -32,6 +32,7 @@
 | [0503-next-greater-element-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/shounak-06/DSA-Practice/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/shounak-06/DSA-Practice/tree/master/0735-asteroid-collision) |
+| [0904-fruit-into-baskets](https://github.com/shounak-06/DSA-Practice/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/shounak-06/DSA-Practice/tree/master/1004-max-consecutive-ones-iii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shounak-06/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Backtracking
@@ -59,6 +60,7 @@
 | [0141-linked-list-cycle](https://github.com/shounak-06/DSA-Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0142-linked-list-cycle-ii) |
 | [0268-missing-number](https://github.com/shounak-06/DSA-Practice/tree/master/0268-missing-number) |
+| [0904-fruit-into-baskets](https://github.com/shounak-06/DSA-Practice/tree/master/0904-fruit-into-baskets) |
 ## String
 |  |
 | ------- |
@@ -193,6 +195,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shounak-06/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0904-fruit-into-baskets](https://github.com/shounak-06/DSA-Practice/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/shounak-06/DSA-Practice/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
