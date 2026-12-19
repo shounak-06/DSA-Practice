@@ -28,6 +28,7 @@
 | [0216-combination-sum-iii](https://github.com/shounak-06/DSA-Practice/tree/master/0216-combination-sum-iii) |
 | [0268-missing-number](https://github.com/shounak-06/DSA-Practice/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/shounak-06/DSA-Practice/tree/master/0283-move-zeroes) |
+| [0455-assign-cookies](https://github.com/shounak-06/DSA-Practice/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/shounak-06/DSA-Practice/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/shounak-06/DSA-Practice/tree/master/0704-binary-search) |
@@ -108,6 +109,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0142-linked-list-cycle-ii) |
 | [0189-rotate-array](https://github.com/shounak-06/DSA-Practice/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/shounak-06/DSA-Practice/tree/master/0283-move-zeroes) |
+| [0455-assign-cookies](https://github.com/shounak-06/DSA-Practice/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/shounak-06/DSA-Practice/tree/master/0876-middle-of-the-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shounak-06/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Floyd's Cycle Finding Algorithm
@@ -137,6 +139,7 @@
 | [0015-3sum](https://github.com/shounak-06/DSA-Practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/shounak-06/DSA-Practice/tree/master/0018-4sum) |
 | [0268-missing-number](https://github.com/shounak-06/DSA-Practice/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/shounak-06/DSA-Practice/tree/master/0455-assign-cookies) |
 ## Matrix
 |  |
 | ------- |
@@ -204,4 +207,12 @@
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/shounak-06/DSA-Practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/shounak-06/DSA-Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/shounak-06/DSA-Practice/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/shounak-06/DSA-Practice/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
