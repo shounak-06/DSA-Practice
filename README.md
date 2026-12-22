@@ -33,6 +33,7 @@
 | [0503-next-greater-element-ii](https://github.com/shounak-06/DSA-Practice/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/shounak-06/DSA-Practice/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/shounak-06/DSA-Practice/tree/master/0735-asteroid-collision) |
+| [0860-lemonade-change](https://github.com/shounak-06/DSA-Practice/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/shounak-06/DSA-Practice/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/shounak-06/DSA-Practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/shounak-06/DSA-Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -211,6 +212,7 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/shounak-06/DSA-Practice/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/shounak-06/DSA-Practice/tree/master/0860-lemonade-change) |
 ## Quicksort
 |  |
 | ------- |
